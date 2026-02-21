@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alec Chapman | Statistician &amp; Health Services Researcher</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Alec Chapman</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ───────────────────────────────────────────────── -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <img src="headshot.jpg" alt="Alec Chapman" class="hero-photo" />
+      <div class="hero-text">
+        <h1>Alec Chapman</h1>
+        <p class="hero-title">PhD Candidate in Biostatistics &amp; Health Services Researcher</p>
+        <p class="hero-affil">University of Utah &amp; Department of Veterans Affairs &mdash; Salt Lake City, UT</p>
+        <p class="hero-bio">
+          I design rigorous statistical analyses to evaluate treatments and interventions,
+          with a primary focus on Veteran homelessness and social determinants of health.
+          My work integrates causal inference, natural language processing, and machine
+          learning applied to large-scale electronic health record data.
+        </p>
+        <div class="hero-actions">
+          <a href="mailto:alec.chapman@hsc.utah.edu" class="btn btn-primary">Get in Touch</a>
+          <a href="https://scholar.google.com/citations?user=6NIBBcYAAAAJ&hl=en" class="btn btn-outline" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/abchapman93" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ──────────────────────────────────────────────── -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div class="about-body">
+          <p>
+            I am a PhD candidate in Population Health Sciences (Biostatistics emphasis) at the
+            University of Utah, advised by Daniel Scharfstein. Concurrently, I work as a data
+            scientist at the VA Salt Lake City Health Care System, where I apply statistical
+            and machine learning methods to large-scale electronic health record (EHR) data.
+          </p>
+          <p>
+            My research sits at the intersection of biostatistics, causal inference, and
+            clinical NLP. I am particularly passionate about using rigorous quantitative
+            methods to evaluate social programs and improve health equity for vulnerable
+            populations, especially Veterans experiencing homelessness and food insecurity.
+          </p>
+          <p>
+            I will complete my PhD in 2025&ndash;2026 and am pursuing faculty positions in
+            biostatistics, health informatics, or related fields where I can continue
+            developing methodology and collaborating with clinicians and policy-makers.
+          </p>
+
+          <h3 class="subsection-title">Awards</h3>
+          <ul class="award-list">
+            <li>2025 University of Utah Department of Population Health Sciences Trainee Paper of the Year</li>
+            <li>2018 NLP Challenges for Detecting Medication and Adverse Drug Events (MADE1.0):
+              1st place in Task 2 (Relation Extraction); 3rd place in Task 3 (End-to-End)</li>
+          </ul>
+        </div>
+
+        <div class="about-sidebar">
+          <div class="info-card">
+            <h3>Education</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>Ph.D., Population Health Sciences</strong>
+                <span>University of Utah, 2021&ndash;2025/26</span>
+                <span class="detail">Biostatistics emphasis &middot; Advisor: Daniel Scharfstein</span>
+              </li>
+              <li>
+                <strong>M.S., Biomedical Informatics</strong>
+                <span>University of Utah, 2018</span>
+              </li>
+              <li>
+                <strong>B.M., Piano Performance</strong>
+                <span>Duquesne University, 2015</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <h3>Technical Skills</h3>
+            <p class="skill-label">Methods</p>
+            <div class="tag-group">
+              <span class="tag">Causal Inference</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Statistical Modeling</span>
+              <span class="tag">Target Trial Emulation</span>
+              <span class="tag">ITS Analysis</span>
+            </div>
+            <p class="skill-label">Languages &amp; Tools</p>
+            <div class="tag-group">
+              <span class="tag">Python</span>
+              <span class="tag">R</span>
+              <span class="tag">SQL</span>
+              <span class="tag">spaCy</span>
+              <span class="tag">scikit-learn</span>
+              <span class="tag">tidyverse</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RESEARCH ───────────────────────────────────────────── -->
+  <section id="research" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Research</h2>
+      <p class="section-lead">
+        My work applies rigorous statistical and computational methods to address health
+        equity challenges facing vulnerable populations.
+      </p>
+      <div class="research-grid">
+        <div class="research-card">
+          <div class="r-icon">&#127968;</div>
+          <h3>Veteran Homelessness</h3>
+          <p>
+            Evaluating the effectiveness of VA homelessness prevention and rapid rehousing
+            programs using target trial emulation and causal inference. I leverage NLP and
+            EHR data to measure long-term housing outcomes at population scale.
+          </p>
+        </div>
+        <div class="research-card">
+          <div class="r-icon">&#128202;</div>
+          <h3>Causal Inference</h3>
+          <p>
+            Designing and analyzing observational studies with target trial emulation,
+            interrupted time series, and semiparametric methods. My dissertation develops
+            novel approaches for longitudinal EHR data subject to irregular observations
+            and informative missingness.
+          </p>
+        </div>
+        <div class="research-card">
+          <div class="r-icon">&#128196;</div>
+          <h3>Clinical NLP</h3>
+          <p>
+            Building NLP systems to extract social determinants of health and clinical
+            outcomes from unstructured clinical text, enabling longitudinal study designs
+            previously infeasible with structured data alone.
+          </p>
+        </div>
+        <div class="research-card">
+          <div class="r-icon">&#127807;</div>
+          <h3>Food Insecurity &amp; SDoH</h3>
+          <p>
+            Studying food insecurity among Veterans using EHR data and NLP, enabling
+            longitudinal analyses of how social needs relate to health outcomes and
+            healthcare utilization.
+          </p>
+        </div>
+      </div>
+
+      <!-- Funding -->
+      <div class="funding-block">
+        <h3 class="subsection-title">Funding</h3>
+        <div class="funding-list">
+          <div class="funding-item">
+            <div class="funding-meta">
+              <span class="funding-title">Evaluating the effect of co-enrollment in HUD-VASH on long-term housing stability for Veterans enrolled in SSVF</span>
+              <span class="funding-date">10/2024 &ndash; 09/2025</span>
+            </div>
+            <p>PI: Richard Nelson, Alec Chapman &middot; Funder: National Center on Homelessness Among Veterans</p>
+          </div>
+          <div class="funding-item">
+            <div class="funding-meta">
+              <span class="funding-title">Assessing the impact of Supportive Services for Veteran Families on reducing unsheltered homelessness</span>
+              <span class="funding-date">10/2023 &ndash; 09/2024</span>
+            </div>
+            <p>PI: Richard Nelson, Alec Chapman &middot; Funder: National Center on Homelessness Among Veterans</p>
+          </div>
+          <div class="funding-item">
+            <div class="funding-meta">
+              <span class="funding-title">Enhancing Longitudinal Assessment of Food Insecurity using Electronic Health Record Data</span>
+              <span class="funding-date">10/2022 &ndash; 09/2023</span>
+            </div>
+            <p>PI: Jorie Butler, Alec Chapman &middot; Funder: HSR&amp;D/IDEAS Center SWIFT funds</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PUBLICATIONS ───────────────────────────────────────── -->
+  <section id="publications" class="section">
+    <div class="container">
+      <h2 class="section-title">Publications</h2>
+      <p class="section-lead">
+        (* first/presenting author) &ensp;&mdash;&ensp;
+        <a href="https://scholar.google.com/citations?user=6NIBBcYAAAAJ&hl=en" target="_blank" rel="noopener">Full list on Google Scholar &#8599;</a>
+      </p>
+
+      <h3 class="pub-group-label">Journal Articles &amp; Proceedings</h3>
+      <ol class="pub-list" reversed>
+        <li class="pub-item">
+          Jones BE, <strong>Chapman AB</strong>, et al. &ldquo;Evaluating the Impact of an Oral Care Initiative on the Risk of Non-Ventilator-Associated Hospital-Acquired Pneumonia.&rdquo;
+          <em>Infection Control and Hospital Epidemiology</em> (in press).
+        </li>
+        <li class="pub-item">
+          Pethani F, <strong>Chapman AB</strong>, et al. &ldquo;Extracting social determinants of health from dental clinical notes.&rdquo;
+          <em>Applied Clinical Informatics</em>. 2025.
+          <a href="https://doi.org/10.1055/a-2616-9858" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item featured-pub">
+          <strong>Chapman AB*</strong>, Scharfstein D, Byrne T, et al. &ldquo;The effect of a Veterans Affairs rapid rehousing and homelessness prevention program on long-term housing instability.&rdquo;
+          <em>Health Services Research</em>. 2024;e14428.
+          <a href="https://doi.org/10.1111/1475-6773.14428" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, Panadero T, Dalrymple R, et al. &ldquo;Studying Veteran food insecurity longitudinally using electronic health record data and natural language processing.&rdquo;
+          <em>AMIA 2025 Clinical Informatics Summit</em> (in press).
+          <a href="https://doi.org/10.1101/2024.08.30.24312861" target="_blank" rel="noopener">Preprint &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Nelson RE, <strong>Chapman AB</strong>, et al. &ldquo;Cost-Effectiveness of Temporary Financial Assistance for Veterans Experiencing Housing Instability.&rdquo;
+          <em>JAMA Network Open</em>, 7(11), e2443396.
+          <a href="https://doi.org/10.1001/jamanetworkopen.2024.43396" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Jones BE, <strong>Chapman AB</strong>, et al. &ldquo;Diagnostic Discordance, Uncertainty, and Treatment Ambiguity in Community-Acquired Pneumonia: A National Cohort Study of 115 U.S. Veterans Affairs Hospitals.&rdquo;
+          <em>Annals of Internal Medicine</em>. Epub 6 August 2024.
+          <a href="https://doi.org/10.7326/M23-2505" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Peterson KS, <strong>Chapman AB</strong>, et al. &ldquo;Automating detection of diagnostic error of infectious diseases using machine learning.&rdquo;
+          <em>PLOS Digital Health</em>. 2024.
+          <a href="https://doi.org/10.1371/journal.pdig.0000528" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Butler JM, Taft T, Taber P, et al., <strong>Chapman A</strong>. &ldquo;Pneumonia diagnosis performance in the emergency department: a mixed-methods study.&rdquo;
+          <em>JAMIA</em>. 2024.
+          <a href="https://doi.org/10.1093/jamia/ocae112" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item featured-pub">
+          <strong>Chapman AB*</strong>, Scharfstein D, Byrne TH, Montgomery AE, et al. &ldquo;Temporary Financial Assistance Reduced The Probability Of Unstable Housing Among Veterans For More Than 1 Year.&rdquo;
+          <em>Health Affairs</em>. 2024;43(2):250&ndash;259.
+          <a href="https://doi.org/10.1377/hlthaff.2023.00730" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, Scharfstein DO, Montgomery AE, et al. &ldquo;Using natural language processing to study homelessness longitudinally with electronic health record data subject to irregular observations.&rdquo;
+          <em>AMIA Annual Symposium Proceedings</em>. 2023.
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10785905/" target="_blank" rel="noopener">PMC &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, Cordasco K, et al. &ldquo;Assessing longitudinal housing status using Electronic Health Record data: a comparison of natural language processing, structured data, and patient-reported history.&rdquo;
+          <em>Frontiers in Artificial Intelligence</em>. 2023.
+          <a href="https://doi.org/10.3389/frai.2023.1187501" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Jones BE, Ying J, et al., <strong>Chapman A</strong>. &ldquo;Hospital Admission Decisions for Older Veterans with Community-onset Pneumonia.&rdquo;
+          <em>Academic Emergency Medicine</em>. 2023.
+          <a href="https://doi.org/10.1111/acem.14655" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, Peterson KS, et al. &ldquo;Development and evaluation of an interoperable natural language processing system for identifying pneumonia across clinical settings of care and institutions.&rdquo;
+          <em>JAMIA Open</em>, 5(4). 2022.
+          <a href="https://doi.org/10.1093/jamiaopen/ooac114" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Byrne T, Montgomery AE, <strong>Chapman AB</strong>, et al. &ldquo;Predictors of Homeless Service Utilization and Stable Housing Status among Veterans.&rdquo;
+          <em>Evaluation and Program Planning</em>. 2022.
+          <a href="https://doi.org/10.1016/j.evalprogplan.2022.102205" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Widanagamaachchi W, Peterson K, <strong>Chapman AB</strong>, et al. &ldquo;A Flexible Framework for Visualizing and Exploring Patient Misdiagnosis over Time.&rdquo;
+          <em>Journal of Biomedical Informatics</em>, 134, 104178. 2022.
+          <a href="https://doi.org/10.1016/j.jbi.2022.104178" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Kalvesmaki A, <strong>Chapman AB</strong>, et al. &ldquo;Analysis of a Request for Information to Support a National Response to the President&apos;s Roadmap to Empower Veterans and End the National Tragedy of Suicide.&rdquo;
+          <em>Health Services Research</em>. 57 Suppl 1, 32&ndash;41. 2022.
+          <a href="https://doi.org/10.1111/1475-6773.13931" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item featured-pub">
+          <strong>Chapman AB*</strong>, Jones A, Kelley AT, et al. &ldquo;ReHouSED: A Novel Measurement of Veteran Housing Stability Using Natural Language Processing.&rdquo;
+          <em>Journal of Biomedical Informatics</em>, 122. 2021.
+          <a href="https://doi.org/10.1016/j.jbi.2021.103903" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          Eyre H, <strong>Chapman AB</strong>, et al. &ldquo;Launching into clinical space with medspaCy: a new clinical text processing toolkit in Python.&rdquo;
+          <em>AMIA Annual Symposium Proceedings</em>. 2021, 438&ndash;447.
+          <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8861690/" target="_blank" rel="noopener">PMC &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, Peterson KS, et al. &ldquo;A Natural Language Processing System for National COVID-19 Surveillance in the US Department of Veterans Affairs.&rdquo;
+          <em>Proc. 1st Workshop on NLP for COVID-19 at ACL 2020</em>.
+          <a href="https://aclanthology.org/2020.nlpcovid19-acl.10/" target="_blank" rel="noopener">ACL Anthology &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, Peterson KS, et al. &ldquo;Detecting adverse drug events with rapidly trained classification models.&rdquo;
+          <em>Drug Safety</em>, 42(1), 147&ndash;156. 2018.
+          <a href="https://doi.org/10.1007/s40264-018-0763-y" target="_blank" rel="noopener">doi &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, et al. &ldquo;Hybrid system for adverse drug event detection.&rdquo;
+          <em>Proc. 1st International Workshop on Medication and Adverse Drug Event Detection</em>. 2018.
+          <a href="https://proceedings.mlr.press/v90/chapman18a.html" target="_blank" rel="noopener">PMLR &#8599;</a>
+        </li>
+        <li class="pub-item">
+          <strong>Chapman AB*</strong>, Mowery DL, Swords DS, Chapman WW, Bucher BT. &ldquo;Detecting Evidence of Intra-Abdominal Surgical Site Infections from Radiology Reports Using Natural Language Processing.&rdquo;
+          <em>AMIA Annual Symposium Proceedings</em>. 2018.
+        </li>
+      </ol>
+
+      <div class="pub-cta">
+        <a href="https://scholar.google.com/citations?user=6NIBBcYAAAAJ&hl=en" class="btn btn-outline" target="_blank" rel="noopener">View All on Google Scholar &#8599;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SOFTWARE ───────────────────────────────────────────── -->
+  <section id="software" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Open-Source Software</h2>
+      <p class="section-lead">
+        I develop and contribute to open-source NLP tools for clinical research.
+      </p>
+      <div class="software-grid">
+        <a href="https://github.com/medspacy/medspacy" class="sw-card" target="_blank" rel="noopener">
+          <h3>medspaCy</h3>
+          <p>Python library for clinical NLP tasks built on spaCy. Supports concept extraction, section detection, and clinical context analysis.</p>
+          <span class="sw-link">github.com/medspacy/medspacy &#8599;</span>
+        </a>
+        <a href="https://github.com/abchapman93/ReHouSED" class="sw-card" target="_blank" rel="noopener">
+          <h3>ReHouSED</h3>
+          <p>NLP pipeline for extracting Veteran housing status from clinical notes, enabling longitudinal measurement of housing stability.</p>
+          <span class="sw-link">github.com/abchapman93/ReHouSED &#8599;</span>
+        </a>
+        <a href="https://github.com/abchapman93/medspacy_pneumonia" class="sw-card" target="_blank" rel="noopener">
+          <h3>medspacy_pneumonia</h3>
+          <p>NLP pipeline for extracting pneumonia misdiagnosis evidence from hospitalizations across diverse clinical settings.</p>
+          <span class="sw-link">github.com/abchapman93/medspacy_pneumonia &#8599;</span>
+        </a>
+        <a href="https://github.com/abchapman93/VA_COVID-19_NLP_BSV" class="sw-card" target="_blank" rel="noopener">
+          <h3>VA COVID-19 NLP BSV</h3>
+          <p>NLP pipeline for national COVID-19 surveillance from clinical text in the VA healthcare system.</p>
+          <span class="sw-link">github.com/abchapman93/VA_COVID-19_NLP_BSV &#8599;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TEACHING ───────────────────────────────────────────── -->
+  <section id="teaching" class="section">
+    <div class="container">
+      <h2 class="section-title">Teaching &amp; Mentoring</h2>
+      <div class="teaching-list">
+        <div class="teach-item">
+          <div class="teach-header">
+            <h3>University of Utah DELPHI Workshops</h3>
+            <span class="teach-date">2023 &ndash; 2024</span>
+          </div>
+          <p class="teach-role">Lead Instructor &mdash; NLP, SQL, and Python</p>
+        </div>
+        <div class="teach-item">
+          <div class="teach-header">
+            <h3>PHS Data Science Summer Workshop</h3>
+            <span class="teach-date">2022</span>
+          </div>
+          <p class="teach-role">Primary Instructor</p>
+          <a href="https://github.com/abchapman93/PHS_Data_Science_2022" class="teach-link" target="_blank" rel="noopener">github.com/abchapman93/PHS_Data_Science_2022 &#8599;</a>
+        </div>
+        <div class="teach-item">
+          <div class="teach-header">
+            <h3>University of Melbourne &mdash; COMP90089</h3>
+            <span class="teach-date">2022</span>
+          </div>
+          <p class="teach-role">Guest Instructor, NLP Module</p>
+          <a href="https://github.com/abchapman93/Melbourne_COMP90089_NLP" class="teach-link" target="_blank" rel="noopener">github.com/abchapman93/Melbourne_COMP90089_NLP &#8599;</a>
+        </div>
+        <div class="teach-item">
+          <div class="teach-header">
+            <h3>Utah Valley University</h3>
+            <span class="teach-date">2019 &ndash; 2021</span>
+          </div>
+          <p class="teach-role">Adjunct Professor &mdash; Information Systems and Technology</p>
+          <p class="teach-desc">Taught two undergraduate courses on healthcare informatics and data science. Designed curriculum, delivered lectures, and mentored students on projects.</p>
+          <a href="https://github.com/abchapman93/info_3700_spring_2021" class="teach-link" target="_blank" rel="noopener">github.com/abchapman93/info_3700_spring_2021 &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────────────── -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p class="contact-intro">
+            I am completing my PhD and will be on the academic job market in 2025&ndash;2026.
+            I welcome inquiries about research collaborations, speaking invitations,
+            and faculty opportunities.
+          </p>
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:alec.chapman@hsc.utah.edu">
+                <span class="ci">&#9993;</span> alec.chapman@hsc.utah.edu
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/alec-chapman/" target="_blank" rel="noopener">
+                <span class="ci">&#128101;</span> linkedin.com/in/alec-chapman
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/abchapman93" target="_blank" rel="noopener">
+                <span class="ci">&#128187;</span> github.com/abchapman93
+              </a>
+            </li>
+            <li>
+              <a href="https://scholar.google.com/citations?user=6NIBBcYAAAAJ&hl=en" target="_blank" rel="noopener">
+                <span class="ci">&#128218;</span> Google Scholar
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="contact-location">
+          <p><strong>Salt Lake City, Utah</strong></p>
+          <p>
+            University of Utah<br />
+            Department of Population Health Sciences
+          </p>
+          <p>VA Salt Lake City Health Care System</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Alec Chapman</p>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky navbar shadow on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks  = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => navLinks.classList.remove('open'))
+    );
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const links    = document.querySelectorAll('.nav-links a');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(l => l.classList.remove('active'));
+          const active = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(s => observer.observe(s));
+  </script>
+</body>
+</html>
